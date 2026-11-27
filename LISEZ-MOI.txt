@@ -1,0 +1,11 @@
+NYZEN STRENGTH — V2
+
+1. Pour tester sur ordinateur : ouvrez index.html dans un navigateur. Certains aperçus de fichiers ne lancent pas JavaScript.
+2. Pour installer sur iPhone : créez un dépôt GitHub (ex. nyzen-strength), importez index.html, manifest.webmanifest, sw.js et les deux icônes PNG à la racine. Dans Settings > Pages, choisissez Deploy from a branch, main, /(root). Ouvrez l'adresse HTTPS publiée dans Safari, puis Partager > Sur l'écran d'accueil.
+3. Dans Exercices, vérifiez les poids, les répétitions de départ et les paliers de votre salle. Les paliers machine ne sont pas devinés. Les charges Smith désignent le total des disques.
+4. Dans Réglages, choisissez l'objectif et la date de départ. Dans Planning, saisissez les résultats réels. Les prévisions ne valent pas validation.
+5. Les données restent locales. Exportez une sauvegarde JSON régulièrement. Pas de synchronisation entre appareils.
+6. Mode reprise / mineur par défaut : validation professionnelle nécessaire pour les hausses, et pas de hausse automatique supérieure à 10 % de résistance. Cet outil ne remplace pas un avis médical.
+
+7. Mode adulte sans restriction : pas de plafond fixe de 10 %. Le prochain palier réel peut être proposé après deux séances maîtrisées (3 répétitions en réserve, sans gêne), sur la première série uniquement. Les grands paliers sont signalés : ne pas forcer.
+8. Mise à jour V1 : remplacer index.html et sw.js dans le même dépôt. Le stockage local et le format des sauvegardes restent identiques. Exporter une sauvegarde avant la mise à jour.
