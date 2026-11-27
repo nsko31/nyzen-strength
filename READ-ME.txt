@@ -1,3 +1,8 @@
+NYZEN STRENGTH V4 — Vitesse réglable et durée personnalisée
+
+Réglages : douce / normale / rapide. Rapide : jusqu’à +2 reps par série si séance facile (4 reps en réserve), sinon +1 si 3 reps en réserve. Deux séances maîtrisées au plafond avant le prochain palier connu, série par série. Les protections mineur/reprise restent indépendantes.
+Durée : 1 à 104 semaines, raccourcis de 1 mois à 2 ans. Les prévisions ne sont jamais des résultats enregistrés.
+
 NYZEN STRENGTH — V2
 
 1. Pour tester sur ordinateur : ouvrez index.html dans un navigateur. Certains aperçus de fichiers ne lancent pas JavaScript.
