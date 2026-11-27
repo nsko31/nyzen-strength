@@ -1,3 +1,9 @@
+NYZEN STRENGTH V5 — Import PDF
+
+Onglet Programme : sélectionnez un PDF contenant du texte sélectionnable. Le lecteur PDF.js est chargé via Internet depuis jsDelivr, puis le fichier est analysé dans le navigateur. Aucun envoi du PDF à un serveur. Les PDF photo ou scans sans couche texte nécessitent une reconnaissance de texte externe ; collez ensuite le texte dans l’onglet. Vérifiez la liste détectée, renseignez les charges manquantes et validez. Les exercices actifs peuvent être remplacés sans effacer les réglages ou l’historique. Les paliers machine restent à renseigner s’ils sont inconnus.
+
+Mise à jour : remplacez index.html et sw.js dans votre dépôt existant (ou tous les fichiers du ZIP). Exportez une sauvegarde JSON avant la mise à jour.
+
 NYZEN STRENGTH V4 — Vitesse réglable et durée personnalisée
 
 Réglages : douce / normale / rapide. Rapide : jusqu’à +2 reps par série si séance facile (4 reps en réserve), sinon +1 si 3 reps en réserve. Deux séances maîtrisées au plafond avant le prochain palier connu, série par série. Les protections mineur/reprise restent indépendantes.
